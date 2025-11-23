@@ -2,9 +2,7 @@
 
 Mise en œuvre complète d'un système de traduction permettant aux utilisateurs de basculer entre 6 langues (français, anglais, italien, arabe, espagnol, allemand) avec détection automatique des paramètres régionaux basée sur les préférences utilisateur enregistrées dans la base de données.
 
-Validation utilisateur requise
 
-IMPORTANT
 
 Décision concernant le périmètre de la traduction requise
 
@@ -25,7 +23,7 @@ Fournir la structure nécessaire pour poursuivre la traduction des autres sectio
 
 
 
-Configuration
+Configuration :
 
 
 translation.yaml
